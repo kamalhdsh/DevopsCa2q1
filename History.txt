@@ -1,0 +1,540 @@
+    1  git branch -v
+    2  git status --short
+    3  git log --graph --oneline --all --decorate
+    4  git diff main..integrate-version3 --stat
+    5  git status --short
+    6  git log --graph --oneline --all --decorate
+    7  git diff main..integrate-version3 --stat
+    8  git switch main
+    9  git merge --no-ff integrate-version3 -m "Merge Version 2 and Version 3 history"
+   10  git push origin main
+   11  git push origin --tags
+   12  git tag -n
+   13  cd ~/devops
+   14  mkdir week2tag
+   15  cd week2tag
+   16  pwd
+   17  git clone https://github.com/kamalhdsh/devopsWeek1.git
+   18  cd devopsWeek1
+   19  git fetch origin --tags
+   20  git tag
+   21  git switch -c tag-test ver1
+   22  git branch
+   23  ls
+   24  cat hellow.sh
+   25  git branch
+   26  nano hellow.sh
+   27  cat hellow.sh
+   28  git status
+   29  git add hellow.sh
+   30  git commit -m "Updated hello file on tag-test branch"
+   31  git push -u origin tag-test
+   32  cd week2
+   33  cd week2tag
+   34  cd ~/devops/week2/devopsWeek1
+   35  git log --graph --oneline --all --decorate
+   36  git tag
+   37  git branch -a
+   38  cd ~/devops/week2tag/devopsWeek1
+   39  git branch
+   40  git log --oneline -3
+   41  git status
+   42  cd ~/devops/week2/devopsWeek1
+   43  pwd
+   44  git switch main
+   45  git pull origin main
+   46  git branch
+   47  git status
+   48  git branch --show-current
+   49  git switch -c CR101
+   50  git branch
+   51  nano cr101.sh
+   52  bash cr101.sh
+   53  git status
+   54  git add cr101.sh
+   55  git commit -m "CR101 - add Bash script"
+   56  git push -u origin CR101
+   57  git branch --show-current
+   58  git switch main
+   59  git pull origin main
+   60  git switch -c CR102
+   61  git branch --show-current
+   62  nano cr102.sh
+   63  bash cr102.sh
+   64  git status
+   65  git add cr102.sh
+   66  git commit -m "CR102 - add Bash script"
+   67  git push -u origin CR102
+   68  cd ~/devops/week2/devopsWeek1
+   69  git branch --show-current
+   70  git switch main
+   71  git pull origin main
+   72  ls
+   73  git branch --show-current
+   74  git merge CR102
+   75  ls
+   76  bash cr102.sh
+   77  git push origin main
+   78  git status
+   79  git push origin --delete CR102
+   80  git branch -d CR102
+   81  git fetch --prune origin
+   82  git branch -r
+   83  cd ~/devops/week2/devopsWeek1
+   84  git switch main
+   85  git pull origin main
+   86  git branch --show-current
+   87  ls
+   88  bash cr101.sh
+   89  bash cr102.sh
+   90  git fetch --prune origin
+   91  git branch -r
+   92  ls -la ~/.ssh
+   93  ssh-keygen -t ed25519 -C "lab3b-second-account" -f ~/.ssh/id_ed25519_lab3b
+   94  eval "$(ssh-agent -s)"
+   95  ssh-add ~/.ssh/id_ed25519_lab3b
+   96  cat ~/.ssh/id_ed25519_lab3b.pub
+   97  nano ~/.ssh/config
+   98  chmod 600 ~/.ssh/config
+   99  ssh -T git@github-lab3b
+  100  mkdir -p ~/devops/lab3b
+  101  cd ~/devops/lab3b
+  102  git clone git@github-lab3b:kamalhdsh/devopsWeek1.git
+  103  cd ~/devops/lab3b/devopsWeek1
+  104  git remote -v
+  105  git config user.name "kmalaka753-droid"
+  106  git config user.email "YOUR_SECOND_ACCOUNT_EMAIL"
+  107  git config user.email "kmalaka753@gmail.com"
+  108  git config user.name
+  109  git config user.email
+  110  git switch main
+  111  git pull origin main
+  112  git switch -c CR103
+  113  git branch --show-current
+  114  nano cr103.sh
+  115  bash cr103.sh
+  116  git status
+  117  git add cr103.sh
+  118  git commit -m "CR103 - added script by second account"
+  119  git log -1 --format='%h | %an <%ae> | %s'
+  120  git push -u origin CR103
+  121  echo "CR104 pushed by kmalaka753-droid"
+  122  cd ~/devops/lab3b/devopsWeek1
+  123  git branch --show-current
+  124  git switch main
+  125  git pull origin main
+  126  git remote -v
+  127  ls -l hellow.sh
+  128  nano hellow.sh
+  129  bash hellow.sh
+  130  git status
+  131  git config user.name
+  132  git config user.email
+  133  git add hellow.sh
+  134  git commit -m "CR104 - update hellow script by second account"
+  135  git log -1 --format='%h | %an <%ae> | %s'
+  136  git push origin main
+  137  cd ~/devops/lab3b/devopsWeek1
+  138  git switch main
+  139  git pull origin main
+  140  bash hellow.sh
+  141  git log -1 --format='%h | %an <%ae> | %s'
+  142  git fetch --prune origin
+  143  git branch -r
+  144  git show origin/CR103:cr103.sh
+  145  #!/bin/bash
+  146  echo "CR103 pushed by kmalaka753-droid"
+  147  mkdir -p ~/devops/lab4
+  148  cd ~/devops/lab4
+  149  git clone https://github.com/kamalhdsh/devsopsProj.git
+  150  cd devsopsProj
+  151  git branch --show-current
+  152  cd devsopsProj
+  153  git branch --show-current
+  154  git clone 
+  155  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  156  ls
+  157  cd -- -devsopsProj
+  158  pwd
+  159  git branch --show-current
+  160  ls -la
+  161  nano count1.sh
+  162  cat count1.sh
+  163  nano count2.sh
+  164  cat count2.sh
+  165  ls count*.sh
+  166  nano count3.sh
+  167  ls count*.sh
+  168  nano count4.sh
+  169  nano count5.sh
+  170  nano count6.sh
+  171  nano count7.sh
+  172  nano count8.sh
+  173  nano count9.sh
+  174  nano count10.sh
+  175  ls count*.sh
+  176  bash count1.sh
+  177  git status
+  178  git add count*.sh
+  179  git status
+  180  git commit -m "Add 10 counting scripts for Lab 4"
+  181  git log -1 --oneline
+  182  git push origin main
+  183  cd ~/devops
+  184  mkdir -p lab5
+  185  cd lab5
+  186  mkdir v1
+  187  cd v1
+  188  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  189  cd -- -devsopsProj
+  190  git switch -c ONE-V1
+  191  git branch
+  192  cd ~/devops/lab5
+  193  mkdir v2
+  194  cd v2
+  195  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  196  cd -- -devsopsProj
+  197  git switch -c ONE-V2
+  198  git branch
+  199  cd ~/devops/lab5/v1/-devsopsProj
+  200  git branch --show-current
+  201  nano count1.sh
+  202  cat count1.sh
+  203  git add count1.sh
+  204  git commit -m "Change count1 output to ONE(1)"
+  205  git push -u origin ONE-V1
+  206  cd ~/devops/lab5/v2/-devsopsProj
+  207  git branch --show-current
+  208  nano count1.sh
+  209  cat count1.sh
+  210  git add count1.sh
+  211  git commit -m "Change count1 output to 1(ONE)"
+  212  git push -u origin ONE-V2
+  213  cd ~/devops/lab5
+  214  mkdir mergeTest
+  215  cd mergeTest
+  216  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  217  cd -- -devsopsProj
+  218  git branch --show-current
+  219  git branch -a
+  220  cd ~/devops/lab5/mergeTest/-devsopsProj
+  221  git branch --show-current
+  222  git merge origin/ONE-V1
+  223  cat count1.sh
+  224  cd ~/devops/lab5/mergeTest/-devsopsProj
+  225  git branch --show-current
+  226  git merge origin/ONE-V2
+  227  cat count1.sh
+  228  nano count1.sh
+  229  cat count1.sh
+  230  git status
+  231  cd ~/devops/lab5/mergeTest/-devsopsProj
+  232  git add count1.sh
+  233  git commit -m "Resolve ONE-V2 merge conflict keeping ONE-V1"
+  234  git push origin main
+  235  cat count1.sh
+  236  git push origin main
+  237  git status
+  238  cd ~/devops/lab5
+  239  mkdir v1-2
+  240  cd v1-2
+  241  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  242  cd -- -devsopsProj
+  243  git switch -c TWO-V1
+  244  git branch
+  245  cat count1.sh
+  246  cd ~/devops/lab5
+  247  200~cd ~/devops/lab5~
+  248  cd v2-2
+  249  cd ~/devops/lab5
+  250  mkdir v2-2
+  251  cd v2-2
+  252  git clone https://github.com/kamalhdsh/-devsopsProj.git
+  253  cd -- -devsopsProj
+  254  git switch -c TWO-V2
+  255  git branch
+  256  cat count2.sh
+  257  cd ~/devops/lab5/v1-2/-devsopsProj
+  258  git branch --show-current
+  259  nano count2.sh
+  260  cat count2.sh
+  261  git add count2.sh
+  262  git commit -m "Change count2 output to TWO(2)"
+  263  git push -u origin TWO-V1
+  264  cd ~/devops/lab5/v2-2/-devsopsProj
+  265  git branch --show-current
+  266  nano count2.sh
+  267  cat count2.sh
+  268  git add count2.sh
+  269  git commit -m "Change count2 output to 2(TWO)"
+  270  git push -u origin TWO-V2
+  271  gh auth status
+  272  gh api user/repository_invitations   --jq '.[] | [.id, .repository.full_name] | @tsv'
+  273  cd ~
+  274  gh repo clone pearse1104/x00220672  ca-prep
+  275  cd ca-prep
+  276  echo "Hello Pearse" > hello.txt
+  277  git add hello.txt
+  278  git commit -m "Add hello test file"
+  279  git push
+  280  cd ~
+  281  gh repo clone pearse1104/YOUR_STUDENT_NUMBER ca-prep
+  282  cd ca-prep
+  283  echo "Hello Pearse" > hello.txt
+  284  git add hello.txt
+  285  git commit -m "Add hello test file"
+  286  git push
+  287  mkdir -p ~/lab6-answers
+  288  cd ~/lab6-answers
+  289  nano q1.sh
+  290  bash ~/lab6-answers/q1.sh
+  291  #bash ~/lab6-answers/q1.sh
+  292  export OWNER="$(gh api user --jq .login)"
+  293  export REPO="$OWNER/lab6"
+  294  export COLLAB="kamalhdsh"
+  295  gh repo view "$REPO" --json nameWithOwner,visibility,defaultBranchRef
+  296  gh api --method PUT "repos/$REPO/collaborators/$COLLAB"   -f permission=push
+  297  gh api "repos/$REPO/invitations"   --jq '.[] | [.invitee.login, .id] | @tsv'
+  298  mkdir -p ~/lab6-answers
+  299  cd ~/lab6-answers
+  300  ls
+  301  nano q2.sh
+  302  bash ~/lab6-answers/q2.sh
+  303  nano q2.sh
+  304  bash ~/lab6-answers/q2.sh
+  305  export OWNER="$(gh api user --jq .login)"
+  306  export REPO="$OWNER/lab6"
+  307  export COLLAB="kamalhdsh"
+  308  bash ~/lab6-answers/q2.sh
+  309  gh api user --jq .login
+  310  nano ~/lab6-answers/q2.sh
+  311  bash ~/lab6-answers/q2.sh
+  312  gh auth login
+  313  gh repo clone YOUR-USERNAME/lab9
+  314  cd lab9
+  315  gh auth login
+  316  gh repo clone kamalhdsh/lab9
+  317  cd lab9
+  318  cat > validate-data.sh <<'EOF'
+  319  #!/usr/bin/env bash
+  320  name="$1"
+  321  mobile="$2"
+  322  if [[ ${#name} -le 15 && ${#mobile} -le 10 ]]; then
+  323    echo PASS
+  324  else
+  325    echo FAIL
+  326  fi
+  327  EOF
+  328  chmod +x validate-data.sh
+  329  pwd
+  330  cd lab9
+  331  mkdir lab9
+  332  cd lab9
+  333  cat > validate-data.sh <<'EOF'
+  334  #!/usr/bin/env bash
+  335  name="$1"
+  336  mobile="$2"
+  337  if [[ ${#name} -le 15 && ${#mobile} -le 10 ]]; then
+  338    echo PASS
+  339  else
+  340    echo FAIL
+  341  fi
+  342  EOF
+  343  chmod +x validate-data.sh
+  344  ./validate-data.sh "Sam Lee" "1234567890"
+  345  ./validate-data.sh "SixteenLetters./validate-data.sh "Sam Lee" "1234567890"" "1234567890"
+  346  ./validate-data.sh "Sam Lee" "12345678901"
+  347  mkdir -p .github/workflows
+  348  nano .github/workflows/basictests.yml
+  349  git add validate-data.sh .github/workflows/basictests.yml
+  350  git commit -m "Add validation script and basic tests"
+  351  git push
+  352  git init -b main
+  353  git remote add origin https://github.com/kamalhdsh/-lab9.git
+  354  git add validate-data.sh .github/workflows/basictests.yml
+  355  git commit -m "Add validation script and basic tests"
+  356  git push -u origin main
+  357  git remote set-url origin https://github.com/kamalhdsh/lab9.git
+  358  cd ~/lab9
+  359  git switch -c test
+  360  nano validate-data.sh
+  361  git add validate-data.sh
+  362  git commit -m "Allow names up to 20 characters"
+  363  git push -u origin test
+  364  nano .github/workflows/basictests.yml
+  365  git add .github/workflows/basictests.yml
+  366  git commit -m "Run tests on main and test branches"
+  367  git push
+  368  git add .github/workflows/basictests.yml
+  369  git commit -m "Run tests on main and test branches"
+  370  git push
+  371  nano .github/workflows/basictests.yml
+  372  git add .github/workflows/basictests.yml
+  373  git commit -m "Update test for 20 character limit"
+  374  git push
+  375  git switch test
+  376  history > history.txt
+  377  nano history.txt
+  378  git add history.txt
+  379  git commit -m "Add lab command history"
+  380  git push
+  381  git switch main
+  382  git pull
+  383  git merge test
+  384  git push
+  385  whoami
+  386  git --version
+  387  git config user.name
+  388  git config user.email
+  389  gh auth login
+  390  gh auth setup-git
+  391  gh auth status
+  392  cd ~
+  393  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  394  cd CA1-CLOUD
+  395  ls
+  396  bash user.sh
+  397  cat user.sh
+  398  ls
+  399  cat myID.txt
+  400  whoami
+  401  git remote set-url origin https://github.com/kamalhdsh/devepsCA1cloud.git
+  402  git remote -v
+  403  git add user.sh myID.txt
+  404  git commit -m"add user.sh and myID,txt"
+  405  git branch -m main
+  406  git push -u orgin main
+  407  git push -u origin main
+  408  git remote set-url origin https://github.com/kamalhdsh/devopsCA1cloud.git
+  409  git push -u origin main
+  410  git auth stauts
+  411  gh auth status
+  412  cd  ~
+  413  gh auth status
+  414  cd ~
+  415  gh repo create lab9 --public --clone
+  416  cd lab9
+  417  git branch -M main
+  418  git status
+  419  ls -la
+  420  gh issue list --state all
+  421  gh --version
+  422  gh auth status
+  423  gh auth login
+  424  gh auth status
+  425  gh auth setup-git
+  426  cd ~
+  427  gh repo create lab9 --public --clone
+  428  cd lab9
+  429  git remote -v
+  430  gh repo view
+  431  gh label create EPIC --color "800080" --description "Main lab task"
+  432  gh issue list
+  433  gh issue list --state all
+  434  ls -la
+  435  ls -la .github/workflows
+  436  git branch -a
+  437  cat validate-data.sh
+  438  cat .github/workflows/basictests.yml
+  439  gh run list --limit 10
+  440  git log --oneline --graph --all -15
+  441  gh repo view --json visibility
+  442  cd ..
+  443  cd ~
+  444  tar xvf doc.tar
+  445  ls
+  446  cd docker-bash dir
+  447  cd ~/docker-bash
+  448  ls
+  449  cat [Dd]ockerfile
+  450  cat hellow.sh
+  451  docker build -t bash .
+  452  docker run -t bash 
+  453  cd ~
+  454  docker build -t ur-bash .
+  455  docker run -t ur-bash
+  456  docker images
+  457  cd ~/docker-py2test
+  458  ls
+  459  cat main.py
+  460  cat [Dd]ockerfile
+  461  docker build -t py2test .
+  462  docker run -t py2test
+  463  cd ~/docker-py3test
+  464  ls
+  465  cat main.py
+  466  docker build -t py3test .
+  467  docker run -t py3test
+  468  docker ps -a
+  469  docker images
+  470  docker network create labnet
+  471  docker ps
+  472  docker inspect -f '{{.Name}} - {{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' ubuntu fedora debian
+  473  docker run -it --name ubuntu --network labnet ubuntu bash
+  474  docker images
+  475  docker ps -a
+  476  cd ~
+  477  gh auth status
+  478  gh auth setup-git
+  479  gh repo clone lab11
+  480  cd lab11
+  481  ls
+  482  git branch
+  483  nano index.html
+  484  cat index.html
+  485  mkdir -p .github/workflows
+  486  nano .github/workflows/cicd.yml
+  487  git add .
+  488  git commit -m "cicd v1"
+  489  git push origin main
+  490  nano index.html
+  491  nano .github/workflows/cicd.yml
+  492  nano .github/workflows/bash-ci.yml
+  493  ls .github/workflows
+  494  git add .github/workflows/
+  495  git commit -m "Separate HTML and Bash workflows"
+  496  git push origin main
+  497  gh auth status
+  498  cd ~
+  499  git clone https://github.com/pearse1104/DevopsCA2q1.git
+  500  cd DevopsCA2q1
+  501  ls -la
+  502  cat cicd.yml
+  503  git remote rename orgin starter
+  504  git remote add https://github.com/kamalhdsh/DevopsCA2q1.git
+  505  git remote -v
+  506  git branch -m main
+  507  mkdir -p .github/workflows
+  508  mv cicd.yml .github/workflows/cicd.yml
+  509  nano .github/workflows/cicd.yml
+  510  git add -a --cicd.yml .github/workflows/cicd.yml
+  511  git add -A --cicd.yml .github/workflows/cicd.yml
+  512  git commit -m "move and configure the deployment workflow"
+  513  git push -u origin main 
+  514  git remote set-url origin https://github.com/kamalhdsh/DevOpsCA2q1.git
+  515  git remote -v
+  516  git add -A -- cicd.yml .github/workflows/cicd.yml
+  517  git status --short
+  518  git commit -m "Move and configure the deployment workflow"
+  519  git push -u origin main
+  520  printf '\n' >> index.html
+  521  git add index.html
+  522  git commit -m "Trigger deployment with index.html change"
+  523  git push
+  524  git pull --no-rebase --no-edit --allow-unrelated-histories origin main
+  525  git push -u origin main
+  526  printf '\n' >> index.html
+  527  git add index.html
+  528  git commit -m "Test deployment after merging GitHub main"
+  529  git push
+  530  nl -ba .github/workflows/cicd.yml
+  531  nano .github/workflows/cicd.yml
+  532  printf '\n' >> index.html
+  533  git add .github/workflows/cicd.yml index.html
+  534  git commit -m "Fix CI job dependency and index.html trigger"
+  535  git push origin main
+  536  git status -sb
+  537  git log -1 --oneline
+  538  git show --stat --oneline HEAD
+  539  whoami > Me.txt
+  540  history > History.txt
